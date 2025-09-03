@@ -1,0 +1,2 @@
+id_paciente,nombre,fecha_nacimiento,edad,sexo,email,telefono,ciudad,fecha_nac_parsed,edad_calc
+85,Juan Torres,1959-06-33,36.0,M,,,Cali,,

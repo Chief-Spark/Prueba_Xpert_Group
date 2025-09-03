@@ -1,0 +1,30 @@
+{
+  "n_pacientes":5010,
+  "n_citas":9961,
+  "duplicados_id_paciente":10,
+  "duplicados_id_cita":0,
+  "fk_citas_sin_paciente":190,
+  "invalid_fecha_nacimiento":4,
+  "invalid_fecha_cita":6592,
+  "future_births":0,
+  "future_citas_>5y":0,
+  "edad_incoherente_count":1973,
+  "sexo_top":{
+    "Male":1049,
+    "F":1004,
+    "Female":972,
+    "M":962
+  },
+  "estado_cita_top":{
+    "Reprogramada":2533,
+    "Cancelada":2490,
+    "Completada":2396
+  },
+  "especialidad_top":{
+    "Neurología":1680,
+    "Ginecología":1674,
+    "Ortopedia":1661,
+    "Pediatría":1638,
+    "Cardiología":1635
+  }
+}

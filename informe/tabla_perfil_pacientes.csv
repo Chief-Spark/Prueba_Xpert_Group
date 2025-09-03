@@ -1,0 +1,9 @@
+Columna,Tipo inferido,% Nulos
+id_paciente,int64,0.0
+nombre,object,0.0
+sexo,object,20.42
+edad,float64,32.87
+fecha_nacimiento,object,0.0
+email,object,50.02
+telefono,object,33.29
+ciudad,object,16.51

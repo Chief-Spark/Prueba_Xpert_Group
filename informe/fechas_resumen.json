@@ -1,0 +1,44 @@
+{
+  "pacientes": [
+    {
+      "Regla": "FEC_NAC_INVALIDA",
+      "Incidencias": 1
+    },
+    {
+      "Regla": "NACIMIENTO_FUTURO",
+      "Incidencias": 0
+    },
+    {
+      "Regla": "EDAD_CALC_FUERA_RANGO",
+      "Incidencias": 0
+    },
+    {
+      "Regla": "EDAD_INCOHERENTE(>|=1AÑO)",
+      "Incidencias": 1651
+    }
+  ],
+  "citas_medicas": [
+    {
+      "Regla": "FEC_CITA_INVALIDA",
+      "Incidencias": 3278
+    },
+    {
+      "Regla": "CITA_MUY_ANTIGUA(<1990)",
+      "Incidencias": 0
+    },
+    {
+      "Regla": "CITA_MUY_FUTURA(>5A)",
+      "Incidencias": 0
+    }
+  ],
+  "cruzadas": [
+    {
+      "Regla": "CITA_ANTES_DE_NACER",
+      "Incidencias": 0
+    },
+    {
+      "Regla": "EDAD_EN_CITA_NEG_O>120",
+      "Incidencias": 0
+    }
+  ]
+}

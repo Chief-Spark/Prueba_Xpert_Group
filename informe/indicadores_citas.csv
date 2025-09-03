@@ -1,0 +1,3 @@
+,Total registros,Duplicados id_cita,Nulos fecha_cita (%),Nulos especialidad (%),Nulos medico (%),Nulos estado_cita (%),Citas sin paciente
+Antes,9961,0,32.90834253588997,16.79550245959241,20.409597429976913,25.51952615199277,190
+Después,9771,0,32.9751304881793,16.82529935523488,20.39709343977075,0.0,0

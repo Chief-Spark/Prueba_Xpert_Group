@@ -1,0 +1,8 @@
+Columna,Tipo inferido,% Nulos
+id_paciente,int64,0.0
+id_cita,object,0.0
+fecha_cita,object,32.91
+especialidad,object,16.8
+medico,object,20.41
+costo,float64,17.31
+estado_cita,object,25.52
